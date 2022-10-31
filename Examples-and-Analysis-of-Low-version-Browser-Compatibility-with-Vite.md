@@ -23,7 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/22230850/199001524-6523a2f4-bc01-4aa6-ad0a-c4d8d1f2aac9.png)
 
-### Test code example
+### Test cases
 
 ```JavaScript
 // main.ts
