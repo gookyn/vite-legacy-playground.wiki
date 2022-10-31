@@ -27,7 +27,7 @@ https://vitejs.dev/guide/#browser-support
 
 #### `esbuild`
 
-vite uses [esbuild](https://esbuild.github.io/) to convert JS, TS, CSS and other syntaxes, which can be [passed to esbuild](https://esbuild.github.io/api/#transform-api) by configuring this option, works in both development and production environments.
+vite uses [esbuild](https://esbuild.github.io/) to transform JS, TS, CSS and other syntaxes, which can be [passed to esbuild](https://esbuild.github.io/api/#transform-api) by configuring this option, works in both development and production environments.
 
 The relevant source code is as follows:
 
@@ -69,7 +69,7 @@ export async function transformWithEsbuild(
 ```
 
 For example:
-The `??` operator only supports Chrome >= 85 and above, so you need to configure this option to convert it into a conditional expression equivalent to a lower version, which is used in a lower version of Chrome. The configuration example is as follows:
+The `??` operator only supports Chrome >= 85 and above, so you need to configure this option to transform it into a conditional expression equivalent to a lower version, which is used in a lower version of Chrome. The configuration example is as follows:
 
 ```JavaScript
 // vite.config.js
